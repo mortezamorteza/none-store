@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f5f6f8">
+    <meta name="description" content="None Store - Discover applications and digital tools.">
+
+    <title>None Store | App Store</title>
+
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="header-inner">
+
+        <a href="#" class="brand">
+            <span class="brand-icon">N</span>
+            <span>None<span class="brand-light">Store</span></span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="#home" data-i18n="nav_home">خانه</a>
+            <a href="#apps" data-i18n="nav_apps">اپلیکیشن‌ها</a>
+            <a href="#categories" data-i18n="nav_categories">دسته‌بندی‌ها</a>
+            <a href="#about" data-i18n="nav_about">درباره ما</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="icon-btn" id="themeBtn" aria-label="Theme">
+                <svg id="themeIcon" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+                </svg>
+            </button>
+
+            <div class="language-box">
+
+                <button class="language-btn" id="languageBtn">
+                    <span>🌐</span>
+                    <span id="currentLanguage">FA</span>
+                    <span class="arrow">⌄</span>
+                </button>
+
+                <div class="language-menu" id="languageMenu">
+                    <button data-lang="fa">فارسی</button>
+                    <button data-lang="en">English</button>
+                    <button data-lang="ar">العربية</button>
+                    <button data-lang="de">Deutsch</button>
+                </div>
+
+            </div>
+
+            <button class="menu-btn" id="menuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+    <a href="#home" data-i18n="nav_home">خانه</a>
+    <a href="#apps" data-i18n="nav_apps">اپلیکیشن‌ها</a>
+    <a href="#categories" data-i18n="nav_categories">دسته‌بندی‌ها</a>
+    <a href="#about" data-i18n="nav_about">درباره ما</a>
+
+</div>
+
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero container" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            <span class="status-dot"></span>
+            <span data-i18n="hero_badge">دنیای دیجیتال، یک قدم نزدیک‌تر</span>
+        </div>
+
+        <h1>
+            <span data-i18n="hero_title">اپلیکیشن‌های مورد علاقه‌ات</span>
+            <span class="gradient-text" data-i18n="hero_highlight">اینجا هستند.</span>
+        </h1>
+
+        <p data-i18n="hero_description">
+            مجموعه‌ای از اپلیکیشن‌ها، ابزارها و تجربه‌های دیجیتال؛
+            همه در یک مکان.
+        </p>
+
+        <div class="hero-search">
+
+            <svg viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m16 16 4 4"/>
+            </svg>
+
+            <input
+                type="search"
+                id="searchInput"
+                data-i18n-placeholder="search_placeholder"
+                placeholder="جستجوی اپلیکیشن..."
+            >
+
+            <span class="search-shortcut">⌕</span>
+
+        </div>
+
+        <div class="hero-meta">
+            <span data-i18n="hero_meta">ساده، سریع و همیشه در دسترس</span>
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="visual-card visual-main">
+
+            <div class="visual-logo">N</div>
+
+            <div class="visual-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="visual-bottom">
+                <span>NONE STORE</span>
+                <span class="visual-dot"></span>
+            </div>
+
+        </div>
+
+        <div class="floating-card floating-one">
+            <span>✦</span>
+            <div>
+                <strong>Discover</strong>
+                <small>New apps</small>
+            </div>
+        </div>
+
+        <div class="floating-card floating-two">
+            <span>↗</span>
+            <div>
+                <strong>Explore</strong>
+                <small>Digital world</small>
+            </div>
+        </div>
+
+        <div class="visual-orbit"></div>
+
+    </div>
+
+</section>
+
+
+<!-- STATS -->
+
+<section class="stats container">
+
+    <div class="stat-item">
+        <strong id="appCount">00</strong>
+        <span data-i18n="stat_apps">اپلیکیشن</span>
+    </div>
+
+    <div class="stat-item">
+        <strong>04</strong>
+        <span data-i18n="stat_languages">زبان</span>
+    </div>
+
+    <div class="stat-item">
+        <strong>∞</strong>
+        <span data-i18n="stat_possibilities">امکانات</span>
+    </div>
+
+</section>
+
+
+<!-- CATEGORIES -->
+
+<section class="section container" id="categories">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="eyebrow" data-i18n="category_eyebrow">EXPLORE</span>
+            <h2 data-i18n="categories_title">دسته‌بندی‌ها</h2>
+        </div>
+
+    </div>
+
+    <div class="category-grid">
+
+        <button class="category-card active" data-category="all">
+            <span class="category-icon">✦</span>
+            <span data-i18n="cat_all">همه</span>
+        </button>
+
+        <button class="category-card" data-category="tools">
+            <span class="category-icon">⌘</span>
+            <span data-i18n="cat_tools">ابزارها</span>
+        </button>
+
+        <button class="category-card" data-category="games">
+            <span class="category-icon">◈</span>
+            <span data-i18n="cat_games">بازی‌ها</span>
+        </button>
+
+        <button class="category-card" data-category="social">
+            <span class="category-icon">◎</span>
+            <span data-i18n="cat_social">اجتماعی</span>
+        </button>
+
+        <button class="category-card" data-category="productivity">
+            <span class="category-icon">▤</span>
+            <span data-i18n="cat_productivity">بهره‌وری</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED -->
+
+<section class="section container" id="apps">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="eyebrow" data-i18n="apps_eyebrow">COLLECTION</span>
+            <h2 data-i18n="apps_title">اپلیکیشن‌ها</h2>
+        </div>
+
+        <span class="result-count" id="resultCount">0 Apps</span>
+
+    </div>
+
+
+    <div class="app-grid" id="appGrid">
+
+        <!-- APPS GENERATED BY JAVASCRIPT -->
+
+    </div>
+
+
+    <div class="empty-state" id="emptyState">
+
+        <span>⌕</span>
+
+        <h3 data-i18n="empty_title">چیزی پیدا نشد!</h3>
+
+        <p data-i18n="empty_description">
+            عبارت دیگری را جستجو کنید.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about-section container" id="about">
+
+    <div class="about-content">
+
+        <span class="eyebrow" data-i18n="about_eyebrow">ABOUT NONE</span>
+
+        <h2 data-i18n="about_title">
+            فراتر از یک فروشگاه اپلیکیشن.
+        </h2>
+
+        <p data-i18n="about_description">
+            None Store فضایی برای معرفی و انتشار
+            اپلیکیشن‌ها و ابزارهای دیجیتال است.
+        </p>
+
+    </div>
+
+    <div class="about-mark">N</div>
+
+</section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-inner container">
+
+        <div class="footer-brand">
+
+            <a href="#" class="brand">
+                <span class="brand-icon">N</span>
+                <span>None<span class="brand-light">Store</span></span>
+            </a>
+
+            <p data-i18n="footer_description">
+                دنیای اپلیکیشن‌ها در یک مکان.
+            </p>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>© 2026 None Store</span>
+
+            <span data-i18n="footer_rights">
+                تمامی حقوق محفوظ است.
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
